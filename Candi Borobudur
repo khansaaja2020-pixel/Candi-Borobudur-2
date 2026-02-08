@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id"> 
+ <head> 
+  <meta charset="UTF-8"> 
+  <title>Candi Borobudur</title> <!-- Responsive --> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- INTERNAL STYLE (tema biru) --> 
+  <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#eef5ff;
+            line-height:1.6;
+        }
+
+        header{
+            background:#0d47a1;
+            color:white;
+            padding:25px;
+            text-align:center;
+        }
+
+        nav{
+            background:#1565c0;
+            padding:12px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 12px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            text-decoration:underline;
+        }
+
+        main{
+            padding:20px;
+            max-width:1000px;
+            margin:auto;
+        }
+
+        section{
+            background:white;
+            margin-bottom:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0d47a1;
+        }
+
+        img, video{
+            width:100%;
+            max-width:600px;
+            border-radius:8px;
+            margin:10px 0;
+        }
+
+        audio{
+            width:100%;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+
+        th, td{
+            border:1px solid #ccc;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background:#bbdefb;
+        }
+
+        tfoot{
+            background:#e3f2fd;
+            font-style:italic;
+        }
+
+        footer{
+            background:#0d47a1;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style> 
+ </head> 
+ <body> <!-- HEADER --> 
+  <header> 
+   <h1>Candi Borobudur</h1> 
+   <p style="color:yellow;">Destinasi Wisata Sejarah Terpopuler di Indonesia</p> <!-- inline style --> 
+  </header> <!-- NAV --> 
+  <nav id="main-navigation"> <a href="#tentang">Tentang</a> <a href="#fasilitas">Fasilitas</a> <a href="#media">Media</a> <a href="#tiket">Tiket</a> <a href="#lokasi">Lokasi</a> 
+  </nav> <!-- MAIN --> 
+  <main> <!-- TENTANG --> 
+   <section id="tentang"> 
+    <article> 
+     <h2>Tentang Borobudur</h2> 
+     <p> <strong>Candi Borobudur</strong> adalah candi Buddha terbesar di dunia yang berada di Magelang, Jawa Tengah. Bangunan bersejarah ini telah diakui sebagai <mark>Warisan Dunia UNESCO</mark>. </p> 
+     <p> Wisatawan dapat menikmati keindahan relief, stupa, dan pemandangan alam sekitar. Tempat ini sangat terkenal untuk melihat <em>sunrise</em> yang menakjubkan. </p> 
+    </article> 
+   </section> <!-- FASILITAS --> 
+   <section id="fasilitas"> 
+    <h2>Fasilitas Wisata</h2> 
+    <ul> 
+     <li>Area parkir luas</li> 
+     <li>Toilet umum</li> 
+     <li>Pemandu wisata</li> 
+     <li>Food court</li> 
+     <li>Toko souvenir</li> 
+    </ul> 
+    <h3>Rencana Perjalanan</h3> 
+    <ol> 
+     <li>Masuk area</li> 
+     <li>Naik ke puncak candi</li> 
+     <li>Foto-foto</li> 
+     <li>Kunjungi museum</li> 
+    </ol> 
+   </section> <!-- MEDIA --> 
+   <section id="media"> 
+   
+    <h2>Galeri & Media</h2>
+    <iframe
+     src="https://drive.google.com/file/d/1KDJCBHKd-tXOCYiybSOzF47PAJ7D-PLs/preview"
+     width="300"
+     height="250">
+    </iframe>
+    
+    <iframe
+     src="https://drive.google.com/file/d/1MkF60Jw8fj24MUErkGlSVGHruURFTqwL/preview"
+     width="300"
+     height="250">
+    </iframe>
+ 
+    <h3>Video Tour</h3>
+    <iframe
+      src="https://drive.google.com/file/d/1gUYq_lHfm-MoQR6ouadj0p_IIUyZarEQ/preview"
+      width="100%"
+      height="315"
+      allow="autoplay"
+    </iframe>
+
+  <h3>Audio Tour</h3> 
+  <iframe
+   src="https://drive.google.com/file/d/1aYx8Cb82M6OFooBXl0Mt4cgLkpLIW8Nm/preview" 
+   width="100%"
+   height="80"
+   allow="autoplay"
+  </iframe>
+  
+  <!-- TABEL --> 
+  <section id="tiket"> 
+  
+   <h2>Paket Harga Tiket Masuk</h2> 
+   <table> 
+    <thead> 
+     <tr> 
+      <th>Kategori</th> 
+      <th colspan="2">Harga</th> 
+     </tr> 
+     <tr> 
+      <th></th> 
+      <th>Anak-anak</th> 
+      <th>Dewasa</th> 
+     </tr> 
+    </thead> 
+    <tbody> 
+     <tr> 
+      <td>Domestik</td> 
+      <td>Rp25.000</td> 
+      <td>Rp50.000</td> 
+     </tr> 
+     <tr> 
+      <td>Mancanegara</td> 
+      <td>Rp150.000</td> 
+      <td>Rp300.000</td> 
+     </tr> 
+    </tbody> 
+    <tfoot> 
+     <tr> 
+      <td colspan="3">Harga dapat berubah sewaktu-waktu</td> 
+     </tr> 
+    </tfoot> 
+   </table> 
+  </section> <!-- LOKASI --> 
+  <section id="lokasi"> 
+   <h2>Lokasi</h2> <a href="https://maps.google.com/?q=borobudur" target="_blank"> Buka di Google Maps </a> 
+  </section> 
+  <footer>
+    © 2026 Website Wisata Candi Borobudur 
+  </footer> <!--
+REFLEKSI:
+1. <section> untuk konten bermakna, <div> hanya pembungkus biasa.
+2. alt membantu aksesibilitas & jika gambar gagal dimuat.
+3. meta viewport membuat tampilan responsif di HP.
+--> 
+ </body>
+</html>
